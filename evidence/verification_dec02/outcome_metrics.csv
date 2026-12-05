@@ -1,0 +1,8 @@
+mode,model,matched,mean_error_bps,direction_agreement_pct
+observed,persistence,10,141.5594427639275,0.0
+observed,ridge_price,10,133.99729494707748,70.0
+published,forest_combined,10,142.17961435105985,40.0
+published,persistence,10,141.5594427639275,0.0
+published,ridge_combined,10,137.18455968567878,40.0
+published,ridge_news,10,142.16332222963956,30.0
+published,ridge_price,10,133.99729494707748,70.0

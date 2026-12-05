@@ -1,0 +1,15 @@
+source,event,count
+Exa,no_explicit_stock_match,15
+Exa,raw,150
+LIHKG,empty_or_link_only,7
+LIHKG,invalid_or_outside_window,208
+LIHKG,no_explicit_stock_match,96
+LIHKG,raw,326
+Naver,invalid_or_outside_window,354
+Naver,raw,1370
+Telegram,ambiguous_multi_stock,8
+Telegram,automated_ranking,10
+Telegram,empty_or_link_only,24
+Telegram,invalid_or_outside_window,1
+Telegram,no_explicit_stock_match,10
+Telegram,raw,73

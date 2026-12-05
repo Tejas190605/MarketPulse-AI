@@ -1,0 +1,18 @@
+{
+  "snapshot_sha256": "e4a7a3e2d2d6c6eb6d2539bfb1bd4018313801563a0610200fb30af1e46e468a",
+  "followup_sha256": {
+    "000660.KS": "bde1da43a5d53d36775ed1e2f0bdcb56750e45fdfb3d83bff983cd8266fd1eb1",
+    "005380.KS": "fffe0054fe96c745adf27f55ae407a1cc1bc1f82876f27c30ee057ed210f693a",
+    "005930.KS": "21f6b5cd2f87390021e35b8d31f0d517d765788b637590a3a4f7f76ef59b2795",
+    "035420.KS": "beab5ed4b41cde92add4beda8087594d576ce42262f1e9a3750e690d263a404c",
+    "035720.KS": "254b3339143c3fda36acae79b4e3347bb6af32dfa88b644d5d7cd0da4d67494b",
+    "0700.HK": "da27d6c86461ac2d34eed67282155f9d1bf14b81c6a24f90c9bb6a28efa88daa",
+    "1211.HK": "aea20590c294b8bd11d97bc9d019f590e2800d1f795429c58fd0b114b64c3919",
+    "1810.HK": "3d08a8eea1745a419a33835aaae0d7e295af9783074fc7598b3b07d93253efcb",
+    "3690.HK": "49cdca8a22b411d162f8b8694bc48a5b91b2adaa405377ad3bfb432f6d49c93c",
+    "9988.HK": "e35d80457b7efea7561b43e941680386c7e402c1899bc0b12eff4ca73cf65428"
+  },
+  "matched_model_rows": 70,
+  "total_model_rows": 70,
+  "limitation": "Retrospective comparison, not prospective forecast: snapshot generated Dec 5 using Dec 2 cutoff. Provider bar completeness and revisions not independently verified."
+}

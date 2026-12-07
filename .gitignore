@@ -28,3 +28,5 @@ __pycache__/
 !/evidence/verification_dec04/
 /evidence/verification_dec04/*
 !/evidence/verification_dec04/freeze_manifest.json
+!/evidence/verification_dec04/outcome_metrics.csv
+!/evidence/verification_dec04/verification_manifest.json

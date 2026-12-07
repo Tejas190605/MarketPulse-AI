@@ -1,0 +1,18 @@
+{
+  "snapshot_sha256": "d9e259b53a2fc46fb350a2773dfa7d69946db7675ea265970105efaaf872d690",
+  "followup_sha256": {
+    "000660.KS": "cd93db587893155d00468f881f6e3e1589115bb81ea06937dcc5220275ff784d",
+    "005380.KS": "d6026b2d9f53370ba8e6bc2c758a102a603532ea3f5f891655fdf555c2918038",
+    "005930.KS": "707c8b552a1884522e1069d22ac88d3f0f5f37e18ebcff94cf95973bc72dbeef",
+    "035420.KS": "f053e3b055b14ff63fa8c0273d8605b75270dec72ae935adabb1eea63e13c932",
+    "035720.KS": "0ce3b4bd62ec77d2369d2f9b3d82199f721066bf88648dcccfa5b4c001692eb5",
+    "0700.HK": "365ad4a516ae9b7dab237cc4625db00753676b6916f8b7779115185efdca855d",
+    "1211.HK": "a1861504463d27f97e767176d25a00c2579413d0b40ca2fcc4e935a1511f0bfd",
+    "1810.HK": "afcf67f64c608792014c185e63f228e96cc20c4cd0cfc1d09386b12cfe45a722",
+    "3690.HK": "6fed73129b2a02cbe7626dedfc58d490c2cc0886382264ab9648bd41f73b83c6",
+    "9988.HK": "d5e32fb35e6ab7d5a4df5134f0d62cf64f5f2c9b479117d3b03d353a51202644"
+  },
+  "matched_model_rows": 70,
+  "total_model_rows": 70,
+  "limitation": "Frozen Dec 4 feature snapshot; generated after cutoff. Local freeze time is not independent proof of prospective publication. Provider bar completeness and revisions not independently verified."
+}

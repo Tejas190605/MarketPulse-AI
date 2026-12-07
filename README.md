@@ -59,11 +59,23 @@ The report is at `refresh_dec05/reports/marketpulse_report.html`. For a collecti
 
 The refreshed pipeline scored 1,168 candidate stock-record pairs (1,033 social and 135 news). It retained 276 explicitly matched social pairs and 135 news candidates for conservative features. Both social platforms are represented per exchange, but only six of ten stocks have both and Meituan has no qualifying social records. Only five of 455 published feature rows contain both social sources. Engagement fields are incomplete; author follower counts and reposts are unavailable. Board-only records are excluded from primary features. The AI-assisted diagnostic reference set contains 49 records, of which 40 have definite relevant sentiment labels: 60% agreement with FLAME2, macro-F1 0.5436; no independent human validation. The nine-sentence smoke test is not a real-world accuracy estimate. Price levels are historical; support/resistance are recent six-bar low/high reference levels, position is not tracked. The sample is small, temporally correlated, and has limited coverage. No profitability, live accuracy or investment suitability is established.
 
-Original Dec 2 forecast outcomes were checked retrospectively. The Dec 4 refreshed snapshot requires a subsequent regular-session bar on Dec 7; see `verify_refreshed.py`. Local timestamps and hashes are not independent proof of forecast issuance. Provider revisions and precise bar completeness are not independently verified.
+Original Dec 2 forecast outcomes were checked retrospectively. The Dec 4 refreshed snapshot (70 model-stock rows) was verified against the Dec 7 regular-session bar (`2026-12-07T00:00:00+00:00`, 70/70 rows matched; see `evidence/verification_dec04/outcome_metrics.csv`):
+
+| Mode | Model | Matched | Mean error (bps) | Direction agreement (%) |
+|---|---|---:|---:|---:|
+| published | persistence | 10 | 143.09 | 0.0 |
+| published | forest_combined | 10 | 162.07 | 30.0 |
+| published | ridge_combined | 10 | 162.92 | 40.0 |
+| published | ridge_news | 10 | 164.91 | 30.0 |
+| published | ridge_price | 10 | 167.87 | 10.0 |
+| observed | persistence | 10 | 143.09 | 0.0 |
+| observed | ridge_price | 10 | 167.87 | 10.0 |
+
+Local timestamps and hashes are not independent proof of prospective forecast issuance. Provider revisions and precise bar completeness are not independently verified.
 
 ## Development and submission
 
-The December 6 local execution reported 37/37 unit tests and 34/34 technical audit checks passing, plus six dashboard scenarios in the refreshed experiment. The Dec 4 forecast snapshot was frozen (70 model-stock rows); its subsequent outcome verification remains pending until the next session. Browser gestures and downloads need manual checks. AI-assisted development and reference annotations should be disclosed accurately. API keys must never be committed; share limited, revocable credentials privately only if necessary for reviewer reproduction.
+The December 6 local execution reported 37/37 unit tests and 34/34 technical audit checks passing, plus six dashboard scenarios in the refreshed experiment. On December 8, `pip check` passed, 37/37 unit tests passed, 6/6 programmatic dashboard scenarios passed, and the frozen Dec 4 forecast snapshot (70 model-stock rows) was verified against the Dec 7 regular-session bar (70/70 matched). Browser gestures and downloads need manual checks. AI-assisted development and reference annotations should be disclosed accurately. API keys must never be committed; share limited, revocable credentials privately only if necessary for reviewer reproduction.
 
 
 ## Repository contents

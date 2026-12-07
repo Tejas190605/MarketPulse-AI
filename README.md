@@ -27,7 +27,7 @@ Refreshed publication-time results (lower MAE is better):
 | Ridge combined | 100.08 | 40.00 |
 | Random forest combined | 84.04 | 42.70 |
 
-Persistence has the lowest return MAE. News-enhanced Ridge has the highest directional agreement in the refreshed sample. Social sentiment did not improve overall forecasting errors. Published-mode results are retrospective; retrieval-mode evaluation is price-only by design. The experiments overlap and are not independent replications.
+Persistence has the lowest return MAE. News-enhanced Ridge has the highest directional agreement in the refreshed sample. Social sentiment did not improve overall forecasting errors. Published-mode results are retrospective; in retrieval (`observed`) mode, KRX tickers have 30 rows with retrieval-time social features, while only price-only models (`persistence` and `ridge_price`) were evaluated in that mode. The experiments overlap and are not independent replications.
 
 ## Reproduction
 
